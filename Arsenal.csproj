@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>Arsenal-TR2013-2.4</AssemblyName>
+    <Product>Arsenal | Tomb Raider 2013</Product>
+    <Description>Offline campaign save editor • Editor de campanha • Editor de partidas</Description>
+    <Version>2.4.0</Version>
+    <EnableDefaultItems>false</EnableDefaultItems>
+    <NuGetAudit>false</NuGetAudit>
+    <Nullable>disable</Nullable>
+    <StartupObject>Arsenal.Painel</StartupObject>
+    <DebugType>none</DebugType>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <SatelliteResourceLanguages>pt-BR;pt;en;es;es-ES</SatelliteResourceLanguages>
+    <PathMap>$(MSBuildProjectDirectory)=/Arsenal</PathMap>
+    <PublishSingleFile>true</PublishSingleFile>
+    <ApplicationIcon Condition="Exists('src\arsenal.ico')">src\arsenal.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="src\Campanha.cs;src\Arquivos.cs;src\Painel.cs;src\Controles.cs;src\Dialogos.cs" />
+    <Compile Include="src\Locais.cs;src\Pastas.cs;src\Idioma.cs;src\Textos.cs;src\SeletorIdioma.cs"/>
+  </ItemGroup>
+</Project>
